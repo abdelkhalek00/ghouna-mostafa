@@ -1,0 +1,60 @@
+.container-fluid{
+    width: 95%;
+    /* background-color: red; */
+}
+.profile img{
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+aside .options .option{
+    transition: all .3s;
+}
+aside .options .option:hover{
+    color: #0E82FD;
+    cursor: pointer;
+}
+
+aside {
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+  background: #fff;
+}
+
+footer li{
+    transition: all .3s;
+}
+footer li:hover{
+    transform: scaleX(1.03);
+    color: #0E82FD;
+    cursor: pointer;
+}
+
+footer i{
+    cursor: pointer;
+    transition: all .3s;
+    background-color: rgba(128, 128, 128, 0.296);
+}
+footer i:hover{
+    transform: scale(1.2);
+}
+footer .fa-facebook:hover{
+    color: blue;
+    background-color: white;
+}
+footer .fa-instagram:hover{
+    color: mediumvioletred;
+    background-color: white;
+}
+footer .fa-twitter:hover{
+    color: deepskyblue;
+    background-color: white;
+}
+footer .fa-linkedin:hover{
+    color: rgba(58, 109, 248, 0.995);
+    background-color: white;
+}
+footer .fa-envelope:hover{
+    color: red;
+    background-color: white;
+}
